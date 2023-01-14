@@ -1,0 +1,1 @@
+- ends intents that should intercept requests done by user via voice interaction with "Intent" and intents that should intercept requests done by Home Assistant with "Response"
