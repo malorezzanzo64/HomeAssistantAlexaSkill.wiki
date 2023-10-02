@@ -1,8 +1,8 @@
-# Creating an Home Assistant entity
+# Creating Home Assistant entities
 
-This entity is needed by the skill to retrieve the text the Echo device has to say, the slot values already known, the event id and the event name
+These entity are needed by the skill to retrieve the text the Echo device has to say, the slot values already known, the event id and the event name
 
-It can be used a template sensor in `/config/configuration.yaml`:
+You can use input text sensors in `/config/configuration.yaml`:
 
 ```yaml
 
