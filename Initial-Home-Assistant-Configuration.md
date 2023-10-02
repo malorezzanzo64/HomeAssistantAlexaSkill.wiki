@@ -5,15 +5,32 @@ This entity is needed by the skill to retrieve the text the Echo device has to s
 It can be used a template sensor in `/config/configuration.yaml`:
 
 ```yaml
-template:
-  - sensor:
-      - name: "Alexa Event"
-        unique_id: sensor.alexa_event
-        state: "alexa_event"
-        attributes:
-              text: ""
-              slots: '{}'
-              id: ""
+
+
+input_text:
+  alexa_event:
+    name: Alexa Event
+    max: 255
+    initial: "alexa_event"
+
+  alexa_event_slots:
+    name: Alexa Event Slots
+    max: 255
+    initial: "{}"
+
+  alexa_event_text:
+    name: Alexa Event Text
+    max: 255
+    initial: ""
+
+  alexa_event_id:
+    name: Alexa Event ID
+    initial: "voice_request"
+
+  alexa_date:
+    name: alexa_date
+    initial: ""
+
 ```
 
 * Translate the entity name to your language to get a smooth experience.
