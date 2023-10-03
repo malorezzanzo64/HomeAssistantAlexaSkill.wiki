@@ -147,7 +147,7 @@ It should complain about the answer of the skill. That proves that the skill is 
 
 It's time to connect the skill to Home Assistant. Open "Code > Skill Code > lambda > constants.js".
 
-<img width="811" alt="Screenshot of the lambda function file" src="https://user-images.githubusercontent.com/1227339/210177310-7fb5a996-892e-4954-a6e2-5c7b995137c2.png">
+![Screenshot 2023-10-04 at 00-14-20 Developer Console](https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/assets/96385154/9351c4d5-a121-482c-806a-bbc273382f54)
 
 Insert the outside URL to your Home Assistant installation into the variable `HOME_ASSISTANT_URL`. Replace the example URL.
 
