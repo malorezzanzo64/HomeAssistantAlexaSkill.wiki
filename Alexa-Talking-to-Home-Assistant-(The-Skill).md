@@ -27,9 +27,9 @@ If you want to use account linking instead, you don't need a token.
 
 ## Language availability check
 
-Actively check if [there is already an interaction model](https://github.com/keatontaylor/alexa-actions/tree/master/skill-package/interactionModels/custom) for your language. The below screenshot may be outdated.
+Actively check if [there is already an interaction model](https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/blob/main/skill-package/interactionModels/custom) for your language. The below screenshot may be outdated.
 
-![Screenshot 2023-01-01 at 14 08 53](https://user-images.githubusercontent.com/1227339/210171599-f6508d21-4618-459a-bd6c-e3f5b53ce98e.png)
+![Screenshot 2023-10-03 at 13-58-07](https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/assets/96385154/0d913ad0-2bb5-4999-8569-21242fd1cafe)
 
 ### Very important notice:
 
