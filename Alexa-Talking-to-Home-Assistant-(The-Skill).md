@@ -115,13 +115,7 @@ In the moment of writing the import does not work as flawlessly and some finishi
 
 Follow the menu to the "Skill Invocation Name". It has unfortunately been set to "change me" during the import. Set it to an invocation name of your choice.
 
-Before:
-
 <img width="493" alt="before: change me" src="https://user-images.githubusercontent.com/1227339/210174006-9db6b268-ce34-4456-8314-a0be49f675b7.png">
-
-After:
-
-<img width="501" alt="after: actionable notifications" src="https://user-images.githubusercontent.com/1227339/210174035-64d4c5ec-fdf0-40ea-bc7d-5f3d34ca25da.png">
 
 ***
 
