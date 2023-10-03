@@ -101,7 +101,7 @@ Insert the URL of the Github repository `https://github.com/malorezzanzo64/HomeA
 
 Don't get confused by a bunch of messages. There are just a lot of asynchronous tasks going on. Provisioning of the resources may take a little longer than one minute. If it doesn't seem to finish within two minutes, though, head back to https://developer.amazon.com/alexa/console/ask/ and find your new skill already listed.
 
-<img width="892" alt="Screenshot of the skills list" src="https://user-images.githubusercontent.com/1227339/210173626-df0bc56d-2c93-47d3-a03c-471aa73a30a2.png">
+![Amazon Alexa Console - Skills list](https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/assets/96385154/6f0af321-965c-483e-a13b-6cd2ec74da79)
 
 # Configurations
 
