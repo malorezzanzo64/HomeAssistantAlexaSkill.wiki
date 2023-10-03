@@ -61,18 +61,10 @@ input_text:
 
 ```
 
-## Available options
-| Option                | Type    | Allowed Values | Description                                                    |
-|:---------------------:|:-------:|:--------------:|:--------------------------------------------------------------:|
-| text                  | string  |                | The text to be spoken by alexa                                 |
-| event                 | string  |                | The event to trigger after alexa gets a response from the user |
-| suppress_confirmation | boolean |                | If it should suppress the "Okay" after every request           |
-
 # Checking success 
 
 Go to _**Developer Tools > STATES**_ and search for it.
-
-<img width="713" alt="Screenshot of search for the entity" src="https://user-images.githubusercontent.com/1227339/210170494-7fcc6602-96ba-4544-a85e-82b311df54d7.png">
+![Strumenti per sviluppatori – Home Assistant](https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/assets/96385154/6e76db5c-cfed-4c24-8c70-c7159110cd64)
 
 ***
 
