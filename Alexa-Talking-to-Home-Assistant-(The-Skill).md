@@ -113,9 +113,7 @@ In the moment of writing the import does not work as flawlessly and some finishi
 
 <img width="461" alt="Screenshot of skill invocation name in the checklist" src="https://user-images.githubusercontent.com/1227339/210235635-47deafdd-5538-4a04-9707-cf7c6be282f3.png">
 
-Follow the menu to the "Skill Invocation Name". It has unfortunately been set to "change me" during the import. Set it to an invocation name of your choice. To help Alexa to detect it, it may be a good idea to use words of your language instead of our proposal "actionable notifications". 
-
-It is not that important, because the skill is calling us, we don't call the skill by its name. Anyway you have to change it to make it testable. During testing it may be necessary to figure out, which name is working for you and you can come back here.
+Follow the menu to the "Skill Invocation Name". It has unfortunately been set to "change me" during the import. Set it to an invocation name of your choice.
 
 Before:
 
@@ -145,7 +143,7 @@ Click the "Build Model" button at the top.
 
 ### Checking Success
 
-After a little while building of the model has been finished. We now can test, that it is addressable. _**Open Test > Devlopment**_. Within the _Alexa Simulator_ use your language to open the skill with it's invocation name. In English you would type "open actionable nofications" if the given name is "actionable notifications".
+After a little while building of the model has been finished. We now can test, that it is addressable. _**Open Test > Devlopment**_. Within the _Alexa Simulator_ use your language to open the skill with it's invocation name. In English you would type "open Home Assistant Alexa Skill" if the given name is "Home Assistant Alexa Skill".
 
 <img width="543" alt="Screenshot of skill invocation within the Alexa Simulator" src="https://user-images.githubusercontent.com/1227339/210175049-4b9d75ec-a018-4052-8cc9-b30037559744.png">
 
@@ -173,11 +171,11 @@ Click the button "Deploy" in the upper right hand corner.
 
 ### Checking Success
 
-After a little while deployment of the model has been finished. We now test, that it can speak to our Home Assistant system. _**Open Test > Devlopment**_. Within the _Alexa Simulator_ use your lange to open the skill with it's invocation name. In English you would type "open actionable notification" if the given name is "actionable notifications".
+After a little while deployment of the model has been finished. We now test, that it can speak to our Home Assistant system. _**Open Test > Devlopment**_. Within the _Alexa Simulator_ use your language to open the skill with it's invocation name. In English you would type "open Home Assistant Alexa Skill" if the given name is "Home Assistant Alexa Skill".
 
 <img width="432" alt="Screenshot of a successful connection to HA" src="https://user-images.githubusercontent.com/1227339/210187728-4447abb0-7c19-452f-9514-8123c6f12b79.png">
 
-We now should get a response speaking the content of `input_text.alexa_actionable_notification`, that we did setup. The Skill did successfully connect to the Home Assistant system. If it didn't you have to check your setup.
+We now should get a response speaking the content of `input_text.alexa_text`, that we did setup. The Skill did successfully connect to the Home Assistant system. If it didn't you have to check your setup.
 
 ***
 
