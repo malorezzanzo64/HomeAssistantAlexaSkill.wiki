@@ -143,9 +143,9 @@ After a little while building of the model has been finished. We now can test, t
 
 It should complain about the answer of the skill. That proves that the skill is addressable. It still does not work, because the code has not been configured yet. If it doesn't relate to the skill at all, it is not addressable and you have to check your setup.
 
-## Configuring the Python Code
+## Configuring the Node JS Code
 
-It's time to connect the skill to Home Assistant. Open "Code > Skill Code > lambda > lambda_function.py".
+It's time to connect the skill to Home Assistant. Open "Code > Skill Code > lambda > constants.js".
 
 <img width="811" alt="Screenshot of the lambda function file" src="https://user-images.githubusercontent.com/1227339/210177310-7fb5a996-892e-4954-a6e2-5c7b995137c2.png">
 
