@@ -51,7 +51,7 @@ Click the button "Create Skill" in the upper right hand corner.
 
 Enter a skill name.
 
-<img width="694" alt="Screenshot of name input" src="https://user-images.githubusercontent.com/1227339/210171533-188187b5-e090-4f36-b13a-46e62577ef66.png">
+![Screenshot of name input](https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/assets/96385154/1ab0d1c0-5339-4dbd-9f29-d6a5706e7745)
 
 ***
 
@@ -67,9 +67,11 @@ Click the button "Next" in the upper right hand corner.
 
 ## Experience, Model, Hosting service
 
-In the following selections choose "Other" > "Custom" > "Alexa-hosted (Python)". 
+In the following selections choose "Other" > "Custom" > "Alexa-hosted (Node.JS)". 
 
-<img width="345" alt="Screenshot of Python skill selection" src="https://user-images.githubusercontent.com/1227339/210172237-899429f0-cbb1-4792-a4b6-f97207386e06.png">
+
+
+https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/assets/96385154/961a76d7-52c3-426f-bb52-ddf2f72b9aba
 
 ***
 
