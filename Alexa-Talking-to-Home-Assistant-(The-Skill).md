@@ -95,7 +95,7 @@ In the "Templates" tab click the button "Import Skill" on the right hand side.
 
 Insert the URL of the Github repository `https://github.com/malorezzanzo64/HomeAssistantAlexaSkill.git` and click the "Import" button.
 
-<img width="554" alt="Screenshot of popup with URL inserted" src="https://user-images.githubusercontent.com/1227339/210173322-3ae210dc-46a8-4705-bdd4-d0e5afb5bd7b.png">
+![Import skill template](https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/assets/96385154/b61d269c-eb7c-45f5-abb4-52a2b505ec80)
 
 ### Troubleshooting
 
