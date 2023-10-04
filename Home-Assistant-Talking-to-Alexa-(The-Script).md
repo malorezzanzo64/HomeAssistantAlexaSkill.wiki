@@ -94,11 +94,11 @@ data:
 * Do translations.
 * Insert your media Player ID.
 
-In **_Developer Tools > EVENTS_** listen to the event `alexa_event`. Hit the `CALL SERVICE` button. 
+In **_Developer Tools > EVENTS_** listen to the event `alexa_test`. Hit the `CALL SERVICE` button. 
 
-<img width="629" alt="Screenshot of request" src="https://user-images.githubusercontent.com/1227339/210271153-021c6056-73ae-441c-8672-6aed33811d95.png">
+![Screenshot of request](https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/assets/96385154/7fde4987-cf90-4cfa-a12c-bc4df8b055ff)
 
-<img width="611" alt="Screenshot of response" src="https://user-images.githubusercontent.com/1227339/210271400-8d0b975d-f051-4eb3-86b4-ffc511e7b2ce.png">
+![Screenshot of response](https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/assets/96385154/a7a5417c-1201-4136-97d1-24ec202bef98)
 
 Your echo device should ask the given question and wait for your answer. You successfully reached skill and device and the answer successfully took the opposite direction.
 
