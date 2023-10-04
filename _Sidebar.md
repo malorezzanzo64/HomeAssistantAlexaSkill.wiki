@@ -1,6 +1,6 @@
 # Index
 
-## Alexa Actionable Notifications
+## Home Assistant Alexa Skill
 
   * [Welcome](./Home)
 
