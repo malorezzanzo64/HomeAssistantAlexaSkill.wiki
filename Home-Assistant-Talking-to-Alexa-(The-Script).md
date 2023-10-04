@@ -8,7 +8,7 @@
 
 You have [created a Custom Skill](./Alexa-Talking-to-Home-Assistant-(The-Skill)). Have the ID of the skill at hand. You can find this on the [Alexa Developer Console](https://developer.amazon.com/alexa/console/ask) by clicking "Copy Skill ID" on the skill you created.
 
-![Screenshot of the skills overview with the copy skill ID button](https://user-images.githubusercontent.com/1227339/210135148-1481bdd4-3d45-448a-976e-ddd6684cb1df.png)
+![Screenshot of the skills overview with the copy skill ID button](https://github.com/malorezzanzo64/HomeAssistantAlexaSkill/assets/96385154/b688720c-1bc0-4b4d-9a11-c8a9e4d5a41b)
 
 You have the ID of your media player at hand (i.e. an Echo device) to set into `media_player.<Your Media Player>` for testing. In doubt go to _**Developer Tools > STATES**_ and search for it.
 
