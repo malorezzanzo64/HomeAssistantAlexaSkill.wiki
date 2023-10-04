@@ -4,6 +4,7 @@ This skill allows to do everything [Alexa Actionable Notifications](https://gith
 Moreover, it adds some extra functionality like:
  - customizing the alexa event name;
  - adding alexa slots and slot ids to the event data;
+ - adding person id to the event data;
 
 
 ## Examples
