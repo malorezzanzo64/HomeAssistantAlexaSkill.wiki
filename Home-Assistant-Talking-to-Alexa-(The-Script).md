@@ -84,17 +84,17 @@ Open two windows of the _**Developer Tools**_ side by side, one for the request,
 In **_Developer Tools > SERVICES > GO TO YAML MODE_** enter:
 
 ```yaml
-service: script.activate_alexa_actionable_notification
+service: script.launch_home_assistant_alexa_skill
 data:
-  text: "Yes or no?"
-  event_id: "alexa_actionable_notification_test"
+  text: Yes or no?
+  id: actionable_notification_salone_selection
   alexa_device: media_player.<Your Media Player>
 ```
 
 * Do translations.
 * Insert your media Player ID.
 
-In **_Developer Tools > EVENTS_** listen to the event `alexa_actionable_notification`. Hit the `CALL SERVICE` button. 
+In **_Developer Tools > EVENTS_** listen to the event `alexa_event`. Hit the `CALL SERVICE` button. 
 
 <img width="629" alt="Screenshot of request" src="https://user-images.githubusercontent.com/1227339/210271153-021c6056-73ae-441c-8672-6aed33811d95.png">
 
